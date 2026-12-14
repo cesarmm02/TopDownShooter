@@ -33,9 +33,10 @@ public class UpgradeManager : MonoBehaviour
 
     public void SelectUpgrade2()
     {
-        playerXP.Health = playerXP.Health + 2;
+        playerXP.UpdateHealth(+2);
         Debug.Log("Upgrade 2 Selected!");
         CloseUpgradeScreen();
+        
     }
 
     public void SelectUpgrade3()
